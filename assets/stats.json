@@ -1,22 +1,23 @@
 {
   "username": "TheDarkGuardian",
-  "updated_utc": "2026-12-20",
+  "updated_utc": "2026-12-21",
   "scope": "Public owned repositories, excluding forks, disabled repos and the profile repository",
-  "public_projects": 7,
+  "public_projects": 11,
   "stars": 8,
   "joined_year": "2019",
   "languages_bytes": {
     "TypeScript": 1312525,
     "Go": 356585,
+    "Rust": 279004,
+    "C#": 217719,
+    "HTML": 87167,
     "Python": 81638,
     "Shell": 39787,
+    "PowerShell": 28308,
     "C": 22224,
     "CSS": 10984,
+    "Batchfile": 6322,
     "JavaScript": 6312,
-    "C#": 6246,
-    "Rust": 6062,
-    "Batchfile": 5492,
-    "HTML": 1300,
     "Dockerfile": 1087
   }
 }
